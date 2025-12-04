@@ -15,9 +15,9 @@ Vous souhaitez rejoindre la résistance et contribuer au code ? Suivez le guide.
    ```
 
 2. **Installer les dépendances :**
-  ```bash
-  npm install
-  # ou
-  pnpm install
-  ```
+   ```bash
+   npm install
+   # ou
+   pnpm install
 
+   ```
