@@ -18,7 +18,7 @@ Une présentation interactive des outils du Libre sous forme de "Cartes RPG".
 ## 3. Easter Egg : Le Câble Libre (Snake) 🐍
 Un mini-jeu caché dans le site pour les initiés.
 * **Activation :** Le joueur doit entrer le **Konami Code** sur son clavier :
-  `↑ ↑ ↓ ↓ ← → ← → B A`
+  `↑ ↑ ↓ ↓ ← → ← →`
 * **Gameplay :** Un serpent néon qui doit "manger" les bugs propriétaires pour nettoyer le système.
 * **Game Over :** Un écran "Kernel Panic" s'affiche si vous échouez.
 
