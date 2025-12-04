@@ -1,0 +1,14 @@
+# 💻 Installation & Développement
+
+Vous souhaitez rejoindre la résistance et contribuer au code ? Suivez le guide.
+
+## Prérequis
+* Node.js 18+
+* pnpm (recommandé) ou npm
+
+## Lancement Local
+
+1. **Cloner le dépôt :**
+   ```bash
+   git clone [https://github.com/VOTRE-PSEUDO/village-numerique-resistant.git](https://github.com/VOTRE-PSEUDO/village-numerique-resistant.git)
+   cd village-numerique-resistant
