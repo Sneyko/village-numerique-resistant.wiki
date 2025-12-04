@@ -21,3 +21,9 @@ Vous souhaitez rejoindre la résistance et contribuer au code ? Suivez le guide.
    pnpm install
 
    ```
+
+3. **Lancer le serveur de développement :**
+   ```bash
+   npm run dev
+
+   ```
