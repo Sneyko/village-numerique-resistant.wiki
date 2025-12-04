@@ -7,6 +7,8 @@ Face à l'obsolescence programmée imposée par les géants de la Tech (Goliath)
 
 > *"Ne jetez pas vos PC de 2015. Libérez-les."*
 
+[**Page des features**](https://github.com/Sneyko/village-numerique-resistant/wiki/Features)
+
 ## ⚡ En un coup d'œil
 Ce projet n'est pas un simple site vitrine. C'est une **expérience interactive** comprenant :
 * 🤖 **Goli-Chat** : Un antagoniste IA qui tente de vous décourager.
