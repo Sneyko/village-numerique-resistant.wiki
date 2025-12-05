@@ -7,6 +7,7 @@ Un chatbot satirique qui incarne la mauvaise foi des Big Tech.
     * Cliquez sur son avatar pour le faire "Rager" (effets de secousse).
     * Au bout de 5 clics... 💥 (Surprise).
 * **Technique :** Géré par `ChatBruti.tsx`. Les réponses sont piochées aléatoirement dans une liste de "Punchlines Maléfiques".
+
 ![Screenshot montrant le ChatBot](https://github.com/Sneyko/village-numerique-resistant/blob/main/public/img/chatbot.png)
 
 ## 2. L'Arsenal de la Résistance 🛡️
