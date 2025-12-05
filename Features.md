@@ -21,6 +21,7 @@ Un mini-jeu caché dans le site pour les initiés.
   `↑ ↑ ↓ ↓ ← → ← →`
 * **Gameplay :** Un serpent néon qui doit "manger" les bugs propriétaires pour nettoyer le système.
 * **Game Over :** Un écran "Kernel Panic" s'affiche si vous échouez.
+![Screenshot montrant le snake](https://github.com/Sneyko/village-numerique-resistant/blob/main/public/img/snake.png)
 
 ## 4. Design "Glitch" & Cyberpunk 👾
 L'identité visuelle reflète le combat numérique.
