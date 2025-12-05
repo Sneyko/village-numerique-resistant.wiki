@@ -15,7 +15,9 @@ Une présentation interactive des outils du Libre sous forme de "Cartes RPG".
 * **Concept :** Chaque logiciel (Linux, Firefox, VLC) est présenté comme un héros avec :
     * Son **Ennemi Juré** (ex: Windows 11).
     * Son **Pouvoir Spécial** (ex: Immunité aux virus).
-* **Usage :** Cliquez sur une carte pour déployer les détails tactiques.
+* **Usage :** Cliquez sur une carte pour déployer les détails tactiques
+
+![Screenshot montrant l'arsenal de résistance](https://github.com/Sneyko/village-numerique-resistant/blob/main/public/img/arsenal.png)
 
 ## 3. Easter Egg : Le Câble Libre (Snake) 🐍
 Un mini-jeu caché dans le site pour les initiés.
@@ -23,6 +25,7 @@ Un mini-jeu caché dans le site pour les initiés.
   `↑ ↑ ↓ ↓ ← → ← →`
 * **Gameplay :** Un serpent néon qui doit "manger" les bugs propriétaires pour nettoyer le système.
 * **Game Over :** Un écran "Kernel Panic" s'affiche si vous échouez.
+
 ![Screenshot montrant le snake](https://github.com/Sneyko/village-numerique-resistant/blob/main/public/img/snake.png)
 
 ## 4. Design "Glitch" & Cyberpunk 👾
@@ -42,3 +45,5 @@ Un véritable jeu de gestion et de stratégie codé en React, où le joueur inca
     * **Indicateurs :** Gérer l'équilibre entre **Budget**, **Obsolescence** et **Satisfaction**.
     * **Événements Aléatoires :** Réagir aux imprévus (Panne serveur, Fin de support Windows) via un système de dialogue narratif.
 * **Tech :** Moteur de jeu maison basé sur un *State Manager* complexe (`game/core/state.ts`) et des composants UI dynamiques.
+
+![Screenshot montrant le jeu](https://github.com/Sneyko/village-numerique-resistant/blob/main/public/img/games.png)
